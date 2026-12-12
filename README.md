@@ -63,16 +63,16 @@
 ## GitHub Analytics & Achievements
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yaseen1924&show_icons=true&theme=tokyonight&hide_border=true" alt="yaseen1924 GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaseen1924&layout=compact&theme=tokyonight&hide_border=true" alt="yaseen1924 Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yaseen1924&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="yaseen1924 GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaseen1924&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="yaseen1924 Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yaseen1924&theme=tokyonight&hide_border=true" alt="yaseen1924 Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=yaseen1924&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="yaseen1924 Contribution Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=yaseen1924&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="yaseen1924 GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=yaseen1924&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=1&column=6" alt="yaseen1924 GitHub Trophies" />
 </p>
 
 ---
